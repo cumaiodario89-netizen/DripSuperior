@@ -1,0 +1,32 @@
+DS DRIPP SUPERIOR - COMO MEXER NO SITE
+
+ESTRUTURA
+  index.html   página
+  style.css    estilos
+  main.js      comportamento (não precisas de mexer)
+  config.js    TUDO o que se edita: número, redes, peças e preços
+  img/         fotos grandes (img/nome.webp) e leves (img/peq/nome.webp)
+
+1) NÚMERO DO WHATSAPP (já está o do vendedor: 856988026)
+   Para mudar, abre config.js e edita a linha  whatsapp: "258856988026"
+   Usa o número com 258 à frente, sem + nem espaços.
+
+2) COLOCAR OS LINKS DAS REDES
+   Em config.js, preenche o "url" de tiktok, facebook e instagram.
+   Enquanto estiver vazio, o nome aparece mas sem link.
+
+3) POR OU MUDAR UM PREÇO
+   Em config.js, na peça: preco: 2899   (número, sem MT)
+   Sem preço: preco: null   (o site não mostra nada e o pedido pergunta o preço)
+
+4) ADICIONAR UMA PEÇA NOVA
+   a) Põe a foto grande em img/ e uma versão com 640 px de largura em img/peq/,
+      ambas com o mesmo nome (ex: casaco-novo.webp).
+   b) Em config.js, copia um bloco de PRODUTOS e muda:
+      id (igual ao nome da foto), n (número seguinte), nome, cat, preco, desc,
+      w e h (largura e altura da foto leve, em pixels).
+   c) cat pode ser Conjuntos, Casacos, Camisas ou Acessórios (ou uma nova, que cria o filtro sozinha).
+
+5) PUBLICAR
+   Envia todos os ficheiros e pastas para o GitHub (index.html na raiz) e liga o GitHub Pages,
+   ou arrasta a pasta para o Netlify Drop.
